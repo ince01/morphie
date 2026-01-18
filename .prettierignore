@@ -1,0 +1,7 @@
+node_modules
+dist
+build
+.vinxi
+.output
+coverage
+pnpm-lock.yaml

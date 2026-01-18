@@ -1,0 +1,33 @@
+{
+  "name": "@morphie/shared",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    },
+    "./platforms": {
+      "import": "./src/platforms.ts",
+      "types": "./src/platforms.ts"
+    },
+    "./styles": {
+      "import": "./src/styles.ts",
+      "types": "./src/styles.ts"
+    },
+    "./types": {
+      "import": "./src/types.ts",
+      "types": "./src/types.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
